@@ -9,7 +9,7 @@ This repository contains the programming assignments and final reports for the C
 The algorithms and data structures were implemented natively in **Python**.
 
 **Team Member:**
-* Ioannis Fillis, AM: 5380
+* Giannis Fillis, AM: 5380
 
 ---
 
