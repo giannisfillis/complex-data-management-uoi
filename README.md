@@ -4,7 +4,7 @@
 [![Institution](https://img.shields.io/badge/Institution-University_of_Ioannina-red.svg)]()
 [![Language](https://img.shields.io/badge/Language-Python-orange.svg)]()
 
-This repository contains the programming assignments and final reports for the Complex Data Management (ΜΥΕ041 - ΠΛΕ081) course at the University of Ioannina, Department of Computer Engineering & Informatics. 
+This repository contains the programming assignments and final reports for the Complex Data Management (ΜΥΕ041) course at the University of Ioannina, Department of Computer Science & Engineering. 
 
 The algorithms and data structures were implemented natively in **Python**.
 
